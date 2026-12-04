@@ -39,13 +39,13 @@ public class MainActivity extends Activity {
         title.setGravity(Gravity.CENTER);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText("快速进入个人热点设置");
+        subtitle.setText("启动后自动打开热点设置");
         subtitle.setTextColor(MUTED_COLOR);
         subtitle.setTextSize(18);
         subtitle.setGravity(Gravity.CENTER);
 
         Button button = new Button(this);
-        button.setText("打开热点设置");
+        button.setText("重新打开热点设置");
         button.setTextSize(25);
         button.setTextColor(Color.WHITE);
         button.setAllCaps(false);
@@ -54,7 +54,7 @@ public class MainActivity extends Activity {
         button.setOnClickListener(view -> openHotspotSettings());
 
         TextView hint = new TextView(this);
-        hint.setText("轻触后在系统页面开启或关闭热点");
+        hint.setText("请在系统页面手动开启或关闭热点");
         hint.setTextColor(MUTED_COLOR);
         hint.setTextSize(16);
         hint.setGravity(Gravity.CENTER);
@@ -69,6 +69,7 @@ public class MainActivity extends Activity {
         root.addView(hint);
 
         setContentView(root);
+        openHotspotSettings();
     }
 
     private void openHotspotSettings() {
