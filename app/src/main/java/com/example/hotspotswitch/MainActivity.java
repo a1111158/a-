@@ -72,7 +72,7 @@ public class MainActivity extends Activity {
     }
 
     private void openHotspotSettings() {
-        Intent tetherSettings = new Intent(Settings.ACTION_TETHER_SETTINGS);
+        Intent tetherSettings = new Intent("android.settings.TETHER_SETTINGS");
         try {
             startActivity(tetherSettings);
         } catch (ActivityNotFoundException | SecurityException ignored) {
